@@ -1,0 +1,7 @@
+path: ./dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 7  # number of classes
+names: ['car', 'motorcycle', 'bicycle', 'auto', 'truck', 'tanker', 'heavy_bike']
